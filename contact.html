@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Contact Aroma Brew Café — enquiry form, hours, and contact details." />
+  <title>Aroma Brew Café | Contact</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container navbar">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">AB</span>
+        <span>Aroma Brew Café</span>
+      </a>
+
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About / Services</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="section">
+      <div class="container two-col">
+        <div>
+          <span class="kicker">Contact</span>
+          <h1>Send an enquiry</h1>
+          <p class="lead">
+            Use the form below to ask about bookings, menu items, or general questions.
+            This form layout includes accessible labels and a clear structure.
+          </p>
+
+          <div class="card">
+            <div class="card-body">
+              <h2>Details</h2>
+              <p class="helper"><strong>Email:</strong> hello@aromabrew.example</p>
+              <p class="helper"><strong>Phone:</strong> +61 98XXXXXXX (fictional)</p>
+              <p class="helper"><strong>Hours:</strong> Mon–Fri 7:00–18:00, Sat–Sun 8:00–17:00</p>
+            </div>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-body">
+            <h2>Enquiry form</h2>
+            <p class="helper">Fields marked required must be completed before submitting.</p>
+
+            <!-- Note: No backend required for this assignment.
+                 action can be #, or a mailto is optional (not required). -->
+            <form action="#" method="post">
+              <div class="form-grid">
+                <div class="form-field">
+                  <label for="fullName">Full name *</label>
+                  <input id="fullName" name="fullName" type="text" autocomplete="name" required />
+                </div>
+
+                <div class="form-field">
+                  <label for="email">Email *</label>
+                  <input id="email" name="email" type="email" autocomplete="email" required />
+                </div>
+
+                <div class="form-field">
+                  <label for="phone">Phone</label>
+                  <input id="phone" name="phone" type="tel" autocomplete="tel" />
+                </div>
+
+                <div class="form-field">
+                  <label for="topic">Enquiry type *</label>
+                  <select id="topic" name="topic" required>
+                    <option value="" selected disabled>Select one</option>
+                    <option value="booking">Booking</option>
+                    <option value="menu">Menu question</option>
+                    <option value="feedback">Feedback</option>
+                    <option value="other">Other</option>
+                  </select>
+                </div>
+
+                <div class="form-field" style="grid-column: 1 / -1;">
+                  <label for="message">Message *</label>
+                  <textarea id="message" name="message" required></textarea>
+                </div>
+              </div>
+
+              <div class="form-actions">
+                <button class="btn btn-primary" type="submit">Submit enquiry</button>
+                <button class="btn btn-secondary" type="reset">Clear</button>
+              </div>
+            </form>
+
+            <p class="helper" style="margin-top: 12px;">
+              
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>Aroma Brew Café</h3>
+        <p class="helper"></p>
+      </div>
+
+      <div>
+        <h3>Quick links</h3>
+        <p><a href="index.html">Home</a></p>
+        <p><a href="about.html">About / Services</a></p>
+        <p><a href="gallery.html">Gallery</a></p>
+      </div>
+
+      <div>
+        <h3></h3>
+        <p class="helper"></p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
